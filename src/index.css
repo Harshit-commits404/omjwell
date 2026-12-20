@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  /* Requested Core Palette */
+  --color-saffron: #B85C24;
+  --color-sindoor: #8E242B;
+  --color-temple-gold: #C6A04A;
+  --color-gold-light: #DFC076;
+  --color-gold-deep: #9B7A2F;
+  --color-ivory: #FFF7E8;
+  --color-ivory-soft: #F7ECDA;
+  --color-ivory-card: #FFFCF5;
+  --color-maroon: #542C24;
+  --color-maroon-deep: #3D1F19;
+  --color-brown: #29221D;
+  --color-brown-soft: #5A4B40;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", "Noto Serif Devanagari", Georgia, serif;
+  --font-body: "Poppins", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-hi-display: "Noto Serif Devanagari", serif;
+  --font-hi-body: "Noto Sans Devanagari", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF7E8;
+    color: #29221D;
+    font-family: var(--font-body);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #FFF7E8;
+    color: #29221D;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+  }
+
+  /* Language-specific typographic harmony */
+  html[lang="hi"] body {
+    font-family: var(--font-hi-body);
+    line-height: 1.72;
+  }
+
+  html[lang="hi"] h1,
+  html[lang="hi"] h2,
+  html[lang="hi"] h3,
+  html[lang="hi"] h4,
+  html[lang="hi"] h5,
+  html[lang="hi"] .font-display {
+    font-family: var(--font-hi-display);
+    letter-spacing: 0.01em !important;
+    line-height: 1.28;
+  }
+
+  html[lang="hi"] .hi-normal-tracking {
+    letter-spacing: 0.04em !important;
+    text-transform: none !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-devanagari {
+  font-family: var(--font-hi-display);
+}
+
+/* Subtle traditional diamond-lotus weave background */
+.bg-motif-dark {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(198, 160, 74, 0.14) 1px, transparent 0),
+    linear-gradient(45deg, transparent 48.5%, rgba(198, 160, 74, 0.05) 49.5%, rgba(198, 160, 74, 0.05) 50.5%, transparent 51.5%),
+    linear-gradient(-45deg, transparent 48.5%, rgba(198, 160, 74, 0.05) 49.5%, rgba(198, 160, 74, 0.05) 50.5%, transparent 51.5%);
+  background-size: 40px 40px, 40px 40px, 40px 40px;
+}
+
+.bg-motif-light {
+  background-image:
+    linear-gradient(45deg, transparent 48.5%, rgba(84, 44, 36, 0.03) 49.5%, rgba(84, 44, 36, 0.03) 50.5%, transparent 51.5%),
+    linear-gradient(-45deg, transparent 48.5%, rgba(84, 44, 36, 0.03) 49.5%, rgba(84, 44, 36, 0.03) 50.5%, transparent 51.5%);
+  background-size: 48px 48px;
+}
+
+/* Graceful arched portrait silhouette inspired by classical Indian architecture */
+.arch-frame {
+  border-radius: 999px 999px 2px 2px;
+}
+
+.arch-frame-soft {
+  border-radius: 170px 170px 4px 4px;
+}
+
+/* Keyboard accessibility focus outline */
+:focus-visible {
+  outline: 2px solid #C6A04A;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
