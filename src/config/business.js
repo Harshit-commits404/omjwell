@@ -22,12 +22,12 @@ export const BUSINESS = {
     {
       id: 'aman',
       name: 'Aman Soni',
-      phoneDisplay: '+91 63075 73098',
-      phoneRaw: '6307573098',
-      telLink: 'tel:+916307573098',
-      whatsappLink: 'https://wa.me/916307573098',
+      phoneDisplay: '+91 86011 54718',
+      phoneRaw: '8601154718',
+      telLink: 'tel:+918601154718',
+      whatsappLink: 'https://wa.me/918601154718',
       whatsappWithMessage: (text) =>
-        `https://wa.me/916307573098?text=${encodeURIComponent(text)}`,
+        `https://wa.me/918601154718?text=${encodeURIComponent(text)}`,
     },
   ],
 
